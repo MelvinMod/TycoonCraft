@@ -10,7 +10,7 @@ Staying faithful to Minecraft's native **16x16** grid, this pack transforms your
 
 Unlike traditional resource packs drawn by hand in image editors, **TycoonCraft is generated 100% programmatically**—with zero AI-generated art and zero external GUI drawing software!
 
-* **Originally Written in C:** The project started as a low-level **pure C** program, drawing raw pixel buffers into `16x16` `.png` files and writing pack metadata (`.mcmeta`) using the exact same code-driven asset approach as my block game **[Game666](https://github.com)**.
+* **Originally Written in C:** The project started as a low-level **pure C** program, drawing raw pixel buffers into `16x16` `.png` files and writing pack metadata (`.mcmeta`) using the exact same code-driven asset approach as my block game **[Game666](https://github.com/MelvinMod/Game666)**.
 * **Converted to Python for Everyone:** After getting the C generator working, I converted the codebase to **Python** so that anyone can easily read, tweak, modify palettes, or generate their own custom textures without needing to compile C code!
 
 ---

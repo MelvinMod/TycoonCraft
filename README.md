@@ -40,7 +40,7 @@ Unlike traditional resource packs drawn by hand in image editors, **TycoonCraft 
 
 ## 📥 Installation
 
-1. Download the latest `TycoonCraft-16x-vX.X-MC26.3.zip` from the [Releases](../../releases) page.
+1. Download the latest `TycoonCraft.zip` from the [Releases](../../releases) page.
 2. Open **Minecraft 26.3**.
 3. Go to **Options** $\rightarrow$ **Resource Packs...**
 4. Click **Open Pack Folder**.

@@ -94,7 +94,7 @@ Found a bug, missing texture, or have an idea for a classic tycoon reference?
 
 ## 📜 Credits & Copyright
 
-* **Created by:** [MelvinMod](https://github.com)
+* **Created by:** [MelvinMod]([https://github.com](https://github.com/MelvinMod))
 * **Inspired by:** *Transport Tycoon Deluxe / OpenTTD* and *RollerCoaster Tycoon* by Chris Sawyer.
 * **Copyright & Remixing:** You are completely welcome to use, remix, edit, and create your own texture packs in this same style! See [COPYRIGHT.md](COPYRIGHT.md) for full details.
 
